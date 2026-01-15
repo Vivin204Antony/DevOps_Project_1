@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# 🎓 InsightLearn: AI-Driven Learning & Assessment Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+InsightLearn is a sophisticated, full-stack AI platform designed to revolutionize test preparation and document comprehension. By leveraging **FastAPI** and **Modern React**, it provides a suite of intelligent tools that automate content generation and simplify complex learning materials.
 
-## Available Scripts
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **Smart MCQ Generation:** Automatically generate multiple-choice questions from any text or document to streamline self-assessment.
+* **AI Chatbot Assistance:** Real-time learning companion to answer queries and explain difficult concepts on the fly.
+* **Automated Summarization:** Condense lengthy research papers or study notes into concise, digestible summaries.
+* **Document Explanation:** Upload documents and receive simplified breakdowns of complex technical or academic language.
+* **Grammar & Clarity Correction:** Built-in AI tools to refine your writing and ensure grammatical precision in study materials.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Technical Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### **Backend (Python & FastAPI)**
+* **FastAPI:** High-performance web framework for building robust AI endpoints.
+* **Generative AI Integration:** Custom logic for MCQ generation, summarization, and chat using industry-leading AI models.
+* **RESTful API Architecture:** Clean, scalable endpoint design for seamless frontend communication.
 
-### `npm run build`
+### **Frontend (React.js)**
+* **Component-Based UI:** Built with React for a dynamic and responsive user experience.
+* **State Management:** Efficient handling of AI-generated data and user inputs.
+* **Modern CSS:** Clean, intuitive interface optimized for both desktop and mobile learners.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```text
+Mini_Project_Insight_Learn/
+├── backend/            # Python FastAPI source code and AI logic
+├── src/                # React components and frontend application logic
+├── public/             # Static assets and index.html
+├── package.json        # Frontend dependencies and scripts
+└── README.md           # Project documentation
+```
+---
+## 💻 Installation & Setup
+Backend Setup
+1) Navigate to the backend directory:
+cd backend
+2) Install Python dependencies:
+pip install -r requirements.txt
+3) Start the FastAPI server:
+uvicorn main:app --reload
 
-### `npm run eject`
+Frontend Setup
+1) Install Node.js dependencies:
+npm install
+2) Start the React development server:
+npm start
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
